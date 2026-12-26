@@ -1,9 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="John Mwarabu. I design and build apps, websites and games. Nairobi, Kenya." width="100%">
-</picture>
+<a href="https://mwarabu.clemwadevelopers.com"><img src="assets/header.svg" alt="John Mwarabu. Software for lunch, laundry, the gym and game night." width="100%"></a>
 
-I'm a software engineer and UI/UX designer, and co-founder of [CleMwa Developers](https://clemwadevelopers.com). I take products from the first sketch to the version people use every day: the interface, the app and the server behind it. I'm open to freelance and product work.
+MagdaPOS rings up your lunch. Luro sends a rider for the laundry. Gymqora checks you in at the gym. Then Bao settles who buys the next round.
+
+I build all four. I'm a software engineer, UI/UX designer and co-founder of [CleMwa Developers](https://clemwadevelopers.com): I draw the screens, write the code and keep the servers running. If your idea belongs in somebody's ordinary day, write to me. I'm open to freelance and product work.
 
 **My website: [mwarabu.clemwadevelopers.com](https://mwarabu.clemwadevelopers.com)**
 
@@ -67,6 +66,8 @@ Laravel, React, Flutter, .NET, PostgreSQL &nbsp;·&nbsp; [Website](https://magda
 </table>
 
 Made with Unity, C# and Blender, with a Node.js server for online play.
+
+<img src="assets/heatmap.svg" alt="My contributions on GitHub in the last year, day by day" width="100%">
 
 ## More work
 

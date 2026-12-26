@@ -67,8 +67,6 @@ Laravel, React, Flutter, .NET, PostgreSQL &nbsp;·&nbsp; [Website](https://magda
 
 Made with Unity, C# and Blender, with a Node.js server for online play.
 
-<img src="assets/heatmap.svg" alt="My contributions on GitHub in the last year, day by day" width="100%">
-
 ## More work
 
 All projects are on [my website](https://mwarabu.clemwadevelopers.com/projects).

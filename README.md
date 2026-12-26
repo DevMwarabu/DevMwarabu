@@ -5,7 +5,9 @@
 
 I'm a software engineer and UI/UX designer, and co-founder of [CleMwa Developers](https://clemwadevelopers.com). I take products from the first sketch to the version people use every day: the interface, the app and the server behind it. I'm open to freelance and product work.
 
-**[See my portfolio](https://mwarabu.clemwadevelopers.com)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/john-mwarabu-845184214/) &nbsp;·&nbsp; [Behance](https://www.behance.net/johnmwarabu1) &nbsp;·&nbsp; [X](https://x.com/JohnMwarab91848) &nbsp;·&nbsp; [Email](mailto:johnmwarabuchone@gmail.com)
+**My website: [mwarabu.clemwadevelopers.com](https://mwarabu.clemwadevelopers.com)**
+
+[LinkedIn](https://www.linkedin.com/in/john-mwarabu-845184214/) &nbsp;·&nbsp; [Behance](https://www.behance.net/johnmwarabu1) &nbsp;·&nbsp; [X](https://x.com/JohnMwarab91848) &nbsp;·&nbsp; [Email](mailto:johnmwarabuchone@gmail.com)
 
 ## Featured work
 
@@ -67,6 +69,8 @@ Laravel, React, Flutter, .NET, PostgreSQL &nbsp;·&nbsp; [Website](https://magda
 Made with Unity, C# and Blender, with a Node.js server for online play.
 
 ## More work
+
+All projects are on [my website](https://mwarabu.clemwadevelopers.com/projects).
 
 - **[Gymqora](https://www.gymqora.com)**: a gym in one app, with memberships, check-in, classes and workouts. On [Google Play](https://play.google.com/store/apps/details?id=com.gymverse.gymverse_member) and the [App Store](https://apps.apple.com/ke/app/gymqora/id6821702641).
 - **[Vendility POS](https://vendora.magdapos.com)**: sales, stock and staff for small businesses, on a phone. On [Google Play](https://play.google.com/store/apps/details?id=com.vendora.vendora) and the [App Store](https://apps.apple.com/us/app/vendility-pos/id6799437523).

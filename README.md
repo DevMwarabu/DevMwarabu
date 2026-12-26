@@ -10,22 +10,22 @@ I build all four. I'm a software engineer, UI/UX designer and co-founder of [Cle
 
 ## Featured work
 
-<a href="https://mwarabu.clemwadevelopers.com/work/magdapos-cloud-system"><img src="assets/magdapos.webp" alt="MagdaPOS on the web and on two phones" width="100%"></a>
+<a href="https://mwarabu.clemwadevelopers.com/work/luro"><img src="assets/luro.webp" alt="Luro on the web, and on two phones that pay for an order and follow the rider on a map" width="100%"></a>
 
-### MagdaPOS
+### Luro
 
-Point of sale for shops, restaurants and bars. One account covers the counter, waiters, the kitchen, stock, staff and reports, on the web, phones, tablets, Windows and macOS.
+A laundry marketplace for Kenya. Customers book a pickup, follow the rider live on a map and pay in the app. Laundromats run their whole day in [Luro Ops](https://mwarabu.clemwadevelopers.com/work/luro-ops).
 
-Laravel, React, Flutter, .NET, PostgreSQL &nbsp;·&nbsp; [Website](https://magdapos.com) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.magdapos.worker.magdapos_worker) &nbsp;·&nbsp; [App Store](https://apps.apple.com/us/app/magdapos-worker/id6803140068)
+Flutter, Laravel, Next.js, WebRTC, PostgreSQL &nbsp;·&nbsp; [Website](https://luro.pro) &nbsp;·&nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.luro.app.luro) &nbsp;·&nbsp; [App Store](https://apps.apple.com/ke/app/luro-laundry-home-cleaning/id6842463607)
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mwarabu.clemwadevelopers.com/work/luro"><img src="assets/luro.webp" alt="Luro on the web and on a phone that follows a rider on the map"></a>
-      <h3>Luro</h3>
-      A laundry marketplace for Kenya. Customers book a pickup, follow the rider live on a map and pay in the app. Laundromats run their day in Luro Ops.
-      <br><br>Flutter, Laravel, Next.js, WebRTC
-      <br><a href="https://luro.pro">Website</a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.luro.app.luro">Google Play</a> &nbsp;·&nbsp; <a href="https://apps.apple.com/ke/app/luro-laundry-home-cleaning/id6842463607">App Store</a>
+      <a href="https://mwarabu.clemwadevelopers.com/work/magdapos-cloud-system"><img src="assets/magdapos.webp" alt="MagdaPOS on the web and on a phone"></a>
+      <h3>MagdaPOS</h3>
+      Point of sale for shops, restaurants and bars: counter, waiters, kitchen, stock, staff and reports, on every device.
+      <br><br>Laravel, React, Flutter, .NET, PostgreSQL
+      <br><a href="https://magdapos.com">Website</a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.magdapos.worker.magdapos_worker">Google Play</a> &nbsp;·&nbsp; <a href="https://apps.apple.com/us/app/magdapos-worker/id6803140068">App Store</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://clemwadevelopers.com"><img src="assets/clemwa.webp" alt="The website of CleMwa Developers on a computer and a phone"></a>
